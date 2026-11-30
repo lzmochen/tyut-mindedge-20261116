@@ -1,0 +1,1 @@
+const releaseAlias={34:'v3.4',395:'v3.9.5'}[new URLSearchParams(location.search).get('v')];if(releaseAlias)location.replace('https://lzmochen.github.io/tyut-mindedge-20261116/versions/'+releaseAlias+'/'+location.hash);
